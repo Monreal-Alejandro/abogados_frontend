@@ -1,0 +1,20 @@
+/* src/app/app.scss */
+/* Estilos globales para toda la aplicación */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc; /* Un fondo gris claro para que resalte el contenido */
+    color: #333;
+}
+
+/* Estilos para el contenedor principal */
+main {
+    min-height: calc(100vh - 12rem); /* Ajusta el alto para que el footer siempre esté abajo */
+}
+
+/* Estilos para los títulos principales */
+h1, h2, h3 {
+    color: #1a202c; /* Color oscuro para los títulos */
+}

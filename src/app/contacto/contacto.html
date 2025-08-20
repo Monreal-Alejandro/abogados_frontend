@@ -1,0 +1,57 @@
+<!-- src/app/contacto/contacto.html -->
+<!-- Esta es la página de "Contacto" del sitio web -->
+
+<section class="contact-section py-16 px-8 md:px-16 bg-gray-100">
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+      <!-- Formulario de Contacto -->
+      <div class="bg-white p-8 rounded-lg shadow-lg">
+        <h2 class="text-3xl font-bold text-gray-800 mb-6">Envíanos un mensaje</h2>
+        <form>
+          <div class="mb-4">
+            <label for="name" class="block text-gray-700 font-bold mb-2">Nombre</label>
+            <input type="text" id="name" name="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0A2A44]">
+          </div>
+          <div class="mb-4">
+            <label for="email" class="block text-gray-700 font-bold mb-2">Correo Electrónico</label>
+            <input type="email" id="email" name="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0A2A44]">
+          </div>
+          <div class="mb-4">
+            <label for="subject" class="block text-gray-700 font-bold mb-2">Asunto</label>
+            <input type="text" id="subject" name="subject" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0A2A44]">
+          </div>
+          <div class="mb-6">
+            <label for="message" class="block text-gray-700 font-bold mb-2">Mensaje</label>
+            <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-[#0A2A44]"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-[#0A2A44] text-white font-bold py-3 px-4 rounded-lg hover:bg-gray-800 transition duration-300">
+            Enviar Mensaje
+          </button>
+        </form>
+      </div>
+  
+      <!-- Información de Contacto y Mapa -->
+      <div>
+        <h2 class="text-3xl font-bold text-gray-800 mb-6">Nuestra Ubicación</h2>
+        <div class="info-card bg-white p-8 rounded-lg shadow-lg mb-6">
+          <p class="text-gray-700 mb-2 font-semibold">Dirección:</p>
+          <p class="text-gray-600">Calle constitucion 135, Zona Centro Norte, Ciudad victoria, CP 45678</p>
+          <p class="text-gray-700 mt-4 mb-2 font-semibold">Teléfono:</p>
+          <p class="text-gray-600">(55) 5555-5555</p>
+          <p class="text-gray-700 mt-4 mb-2 font-semibold">Correo Electrónico:</p>
+          <p class="text-gray-600">contacto@bufeterg.com</p>
+        </div>
+  
+        <div class="map-container w-full h-80 rounded-lg shadow-lg overflow-hidden">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.610515159424!2d-99.16723238519106!3d19.43260788686159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f93a9032d847%3A0x1d5a7114170c5384!2sCiudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1625078123456!5m2!1ses-419!2smx"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+  

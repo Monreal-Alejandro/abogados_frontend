@@ -1,0 +1,41 @@
+<!-- src/app/home/home.html -->
+<!-- Esta es la página de inicio del sitio web -->
+
+<!-- Sección de Héroe (Hero Section) -->
+<section class="hero bg-cover bg-center text-white py-24 px-8 md:px-16">
+    <div class="container mx-auto text-center bg-black bg-opacity-50 p-8 rounded-lg shadow-xl">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Monreal & Asociados</h1>
+      <p class="text-xl md:text-2xl font-light">Especialistas en derecho que defienden tus intereses con profesionalismo y ética.</p>
+      <a [routerLink]="['/contacto']" class="mt-8 inline-block bg-white text-[#0A2A44] font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-200 transition duration-300">
+        Contáctanos para una consulta
+      </a>  
+    </div>
+  </section>
+  
+  <!-- Sección de Servicios Principales -->
+  <section class="services py-16 px-8 md:px-16 bg-gray-100">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-12">Nuestras Áreas de Práctica</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Tarjeta de Servicio 1 -->
+        <div class="service-card bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-105">
+          <div class="text-4xl text-[#0A2A44] mb-4">🏛️</div>
+          <h3 class="text-xl font-bold text-gray-800 mb-2">Derecho Civil</h3>
+          <p class="text-gray-600">Resolución de conflictos de propiedad, contratos y herencias. Te asesoramos y representamos en cada etapa del proceso.</p>
+        </div>
+        <!-- Tarjeta de Servicio 2 -->
+        <div class="service-card bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-105">
+          <div class="text-4xl text-[#0A2A44] mb-4">💼</div>
+          <h3 class="text-xl font-bold text-gray-800 mb-2">Derecho Laboral</h3>
+          <p class="text-gray-600">Defensa de los derechos de los trabajadores y asesoramiento a empresas en normativas laborales, despidos y contratos.</p>
+        </div>
+        <!-- Tarjeta de Servicio 3 -->
+        <div class="service-card bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-105">
+          <div class="text-4xl text-[#0A2A44] mb-4">🏢</div>
+          <h3 class="text-xl font-bold text-gray-800 mb-2">Derecho Corporativo</h3>
+          <p class="text-gray-600">Asesoramiento integral a empresas para su constitución, fusiones, adquisiciones y cumplimiento normativo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  

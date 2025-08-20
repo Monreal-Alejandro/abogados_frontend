@@ -1,0 +1,11 @@
+/* src/app/servicios/servicios.scss */
+/* Estilos para el componente de servicios */
+
+.service-item {
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 2rem;
+    &:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+}

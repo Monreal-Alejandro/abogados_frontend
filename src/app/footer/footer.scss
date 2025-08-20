@@ -1,0 +1,10 @@
+/* src/app/footer/footer.scss */
+/* Estilos para el componente de pie de página */
+
+footer {
+    svg {
+        /* Define un tamaño fijo para todos los íconos SVG dentro del footer */
+        width: 1.8rem;
+        height: 1.8rem;
+    }
+}
